@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paradise6412341.onrender.com/sitemap.xml
